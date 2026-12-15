@@ -2,7 +2,7 @@
   "package_name": "com.example.aplicacion_de_clase",
   "version_name": "2.0.1",
   "version_code": 4,
-  "apk_url": "https://github.com/axelsmc/omnia-app/releases/download/v2.0.1/omnia-release.apk",
+  "apk_url": "https://github.com/axelsmc/omnia-app/releases/download/v2.0.1/omnia.apk",
   "sha256": "40920d3d55a77074755e9a0dde20e10c2d1420298de9f2501b984d8eef1cd03a",
   "release_notes": [
     "Se corrigió la configuración del widget de OMNIA en la pantalla de inicio.",
