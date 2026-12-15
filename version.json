@@ -1,12 +1,12 @@
 {
   "package_name": "com.example.aplicacion_de_clase",
-  "version_name": "2.0.0",
-  "version_code": 3,
-  "apk_url": "https://github.com/axelsmc/omnia-app/releases/download/v2.0.0/OMNIA-2.0-dictado-release.apk",
-  "sha256": "82EB85438284EE30F68247773EF8F3F1006EC7B335AC9015DFA9829AEC686453",
+  "version_name": "2.0.1",
+  "version_code": 4,
+  "apk_url": "https://github.com/axelsmc/omnia-app/releases/download/v2.0.1/omnia-release.apk",
+  "sha256": "40920d3d55a77074755e9a0dde20e10c2d1420298de9f2501b984d8eef1cd03a",
   "release_notes": [
-    "OMNIA 2.0: dictado por voz integrado en apuntes.",
-    "Inserción de texto en la posición del cursor.",
-    "Mejoras y correcciones."
+    "Se corrigió la configuración del widget de OMNIA en la pantalla de inicio.",
+    "Se añadió soporte en la app para avisos push al compartir tareas; requiere configurar la función y el webhook de Supabase.",
+    "Mejoras visuales en las herramientas de códigos QR."
   ]
 }
